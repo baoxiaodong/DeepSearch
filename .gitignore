@@ -1,0 +1,30 @@
+# ---- 敏感配置（严禁提交真实密钥）----
+.env
+.env.local
+.env.*.local
+
+# ---- Python ----
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# ---- 本地数据 / 数据库 ----
+app/data/*.db
+*.sqlite
+*.sqlite3
+
+# ---- 前端依赖与构建产物 ----
+node_modules/
+front/agent_front/dist/
+front/agent_front/.vite/
+
+# ---- 编辑器 / 系统 ----
+.DS_Store
+.idea/
+*.log
